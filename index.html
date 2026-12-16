@@ -41,7 +41,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 <h2>3. البيانات التي يعالجها التطبيق</h2>
 <ul>
 <li><strong>الملف الشخصي:</strong> الاسم الظاهر، واسم المستخدم، والمرحلة الدراسية، والعمر أو فئته العمرية، والجنس عند إدخاله، والنبذة الشخصية، والشارة، ورابط الصورة. تُستخدم هذه المعلومات لإدارة الحساب وتخصيص المحتوى وعرض الملف العام. قد يظهر الاسم واسم المستخدم والمرحلة والنبذة والصورة والشارة للمستخدمين الآخرين ضمن ميزات المجتمع.</li>
-<li><strong>صور الملف الشخصي:</strong> يمكن استخدام صورة Google أو رفع صورة إلى مساحة تخزين Supabase. صور الحسابات محفوظة في مساحة صور عامة، لذلك قد يتمكن من يحصل على رابط الصورة من عرضها. لا ترفع صورة لا ترغب في مشاركتها.</li>
+<li><strong>صور الملف الشخصي:</strong> يمكن للمستخدم رفع صورة إلى مساحة تخزين Supabase. صور الحسابات محفوظة في مساحة صور عامة، لذلك قد يتمكن من يحصل على رابط الصورة من عرضها. لا ترفع صورة لا ترغب في مشاركتها.</li>
 <li><strong>الغرفة الجماعية:</strong> تُعالج الرسائل التي يرسلها الطالب، وأنواعها، وتاريخ إرسالها وتعديلها أو إخفائها أو حذفها، والردود والتفاعلات. قد تشمل الرسائل نصوصاً وملصقات وصوراً ومقاطع صوتية أو مرئية بحسب الميزة المستخدمة.</li>
 <li><strong>المحادثات الخاصة:</strong> تُعالج الرسائل بين طرفي المحادثة، ومعرّفات المرسل والمستلم، وأوقات الإرسال والقراءة والتعديل، والتفاعلات المرتبطة بها. تُستخدم هذه البيانات لتقديم المراسلة ومزامنتها بين الأجهزة.</li>
 <li><strong>الوسائط والملفات:</strong> تُخزّن الملفات التي يرفعها المستخدم لميزات المجتمع في مساحات Supabase Storage المخصصة، مثل الصور والملصقات والصوت والفيديو. ترتبط الملفات بالحساب الذي رفعها.</li>
@@ -60,7 +60,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 <h2>5. المساعد الذكي والجهات التي تستلم البيانات</h2>
 <p>يمر طلب المساعد عبر Cloudflare Worker، ثم يُرسل محتوى السؤال والسياق والمرحلة إلى Google Gemini. يحاول التطبيق والخادم إزالة بعض الأنماط الواضحة للبريد الإلكتروني وأرقام الهواتف، لكن التنقية ليست مضمونة ولا تكشف كل الأسماء أو العناوين أو البيانات الحساسة. لا تدخل أي معلومات شخصية أو سرية في المساعد.</p>
 <ul>
-<li><strong>Google:</strong> تسجيل الدخول عبر Google، ومعالجة طلبات المساعد عبر Gemini. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>.</li>
+<li><strong>Google:</strong> معالجة طلبات المساعد عبر Gemini. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>.</li>
 <li><strong>Supabase:</strong> المصادقة وقاعدة البيانات وتخزين الملفات والرسائل والملفات الشخصية. <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Supabase</a>.</li>
 <li><strong>Cloudflare:</strong> تشغيل الخادم الوسيط ومعالجة طلبات المساعد والبلاغات وبعض بيانات التشغيل. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">سياسة خصوصية Cloudflare</a>.</li>
 <li><strong>GitHub:</strong> استضافة صفحة السياسة وملف الأخبار الاحتياطي وبعض الموارد العامة. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-notice" target="_blank" rel="noopener noreferrer">إشعار خصوصية GitHub</a>.</li>
@@ -81,7 +81,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 
 <h2>9. حذف الحساب والبيانات</h2>
 <p>يمكن للمستخدم المسجل الدخول بدء الحذف من داخل التطبيق عبر: <strong>المزيد ← حذف الحساب نهائياً ← تأكيد الحذف</strong>. يطلب التطبيق من الخادم التحقق من جلسة المستخدم ثم حذف حساب المصادقة والملف الشخصي والرسائل الجماعية والخاصة وتفاعلاتها والإشعارات وارتباطات الحظر وبيانات الإشراف والملفات التي رفعها الحساب، ثم إنهاء الجلسات. كما يزيل التطبيق بيانات الملف الشخصي المحلية وذاكرة المحادثات الخاصة وقائمة الحسابات المحفوظة لهذا الحساب على الجهاز بعد نجاح العملية.</p>
-<p>إذا تعذر الدخول إلى التطبيق، يمكن تقديم طلب حذف خارجي من <a href="delete-account.html">صفحة طلب حذف الحساب</a> أو مراسلة <a href="mailto:dhwalfqar666@gmail.com">البريد المخصص</a> مع ذكر البريد المرتبط بالحساب واسم المستخدم إن وجد. لا ترسل كلمة المرور أو رموز Google أو رموز التحقق. قد نطلب معلومات محدودة للتحقق من ملكية الحساب قبل تنفيذ الطلب.</p>
+<p>إذا تعذر الدخول إلى التطبيق، يمكن تقديم طلب حذف خارجي من <a href="delete-account.html">صفحة طلب حذف الحساب</a> أو مراسلة <a href="mailto:dhwalfqar666@gmail.com">البريد المخصص</a> مع ذكر البريد المرتبط بالحساب واسم المستخدم إن وجد. لا ترسل كلمة المرور أو رموز التحقق. قد نطلب معلومات محدودة للتحقق من ملكية الحساب قبل تنفيذ الطلب.</p>
 <p>حذف الحساب لا يعني حذف سجلات التشغيل التي يحتفظ بها مزودو الخدمة وفق سياساتهم، ولا النسخ أو لقطات الشاشة التي سبق أن حفظها مستخدم آخر على جهازه. كما قد تبقى بلاغات المساعد غير المرتبطة بمعرّف الحساب في Cloudflare KV حتى انتهاء مدة الاحتفاظ المحددة أعلاه.</p>
 
 <h2>10. خيارات المستخدم</h2>
@@ -117,7 +117,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 <h2>3. Information processed by the app</h2>
 <ul>
 <li><strong>Student profile:</strong> Display name, username, school stage, age or age band, optional gender, bio, badge, and profile-image URL. This information is used to manage the account, tailor learning content, and display the public profile. Other users may see the display name, username, stage, bio, profile image, and badge in community features.</li>
-<li><strong>Profile images:</strong> The app may use a Google profile image or an uploaded image stored in Supabase Storage. Profile images are stored in a public image bucket, so anyone with the image URL may be able to view it. Do not upload an image you do not want to share.</li>
+<li><strong>Profile images:</strong> Users may upload a profile image stored in Supabase Storage. Profile images are stored in a public image bucket, so anyone with the image URL may be able to view it. Do not upload an image you do not want to share.</li>
 <li><strong>Group chat:</strong> Messages, message types, timestamps, edits, hiding/deletion status, replies, and reactions are processed. Depending on the feature, messages may include text, stickers, images, voice recordings, or videos.</li>
 <li><strong>Private messages:</strong> Message content, sender and recipient identifiers, sent/read/edited timestamps, and reactions are processed to provide and synchronize one-to-one messaging.</li>
 <li><strong>Media and files:</strong> Files uploaded for community features are stored in dedicated Supabase Storage buckets, including images, stickers, audio, and video. Files are associated with the account that uploaded them.</li>
@@ -136,7 +136,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 <h2>5. AI processing and service providers</h2>
 <p>AI assistant requests pass through a Cloudflare Worker and then the question, conversation context, and school stage are sent to Google Gemini. The app and server attempt to remove some obvious email and phone-number patterns, but this filtering is limited and cannot reliably identify all names, addresses, or sensitive information. Never enter personal or confidential information into the assistant.</p>
 <ul>
-<li><strong>Google:</strong> Google Sign-In and Gemini processing for AI requests. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+<li><strong>Google:</strong> Gemini processing for AI requests. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
 <li><strong>Supabase:</strong> Authentication, database, and storage for profiles, messages, and files. <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">Supabase Privacy Policy</a>.</li>
 <li><strong>Cloudflare:</strong> Hosting the intermediary server and processing AI requests, reports, and some operational data. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.</li>
 <li><strong>GitHub:</strong> Hosting this policy page, the fallback news file, and some public resources. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-notice" target="_blank" rel="noopener noreferrer">GitHub Privacy Notice</a>.</li>
@@ -157,7 +157,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 
 <h2>9. Account and data deletion</h2>
 <p>A signed-in user can start deletion in the app using: <strong>More → Delete account permanently → Confirm deletion</strong>. The server verifies the user's session and then deletes the authentication account, profile, group and private messages, reactions, notifications, block relationships, moderation records, and files uploaded by that account, before ending the sessions. After successful deletion, the app also removes local profile fields, private-message caches, and the remembered-account entry for that account from the device.</p>
-<p>If the user cannot access the app, they can submit an external deletion request through the <a href="delete-account.html">account deletion request page</a> or email <a href="mailto:dhwalfqar666@gmail.com">the developer</a> with the account email and username, if available. Never send a password, Google token, or verification code. Limited information may be requested to verify account ownership before processing the request.</p>
+<p>If the user cannot access the app, they can submit an external deletion request through the <a href="delete-account.html">account deletion request page</a> or email <a href="mailto:dhwalfqar666@gmail.com">the developer</a> with the account email and username, if available. Never send a password or verification code. Limited information may be requested to verify account ownership before processing the request.</p>
 <p>Account deletion does not erase operational logs retained by providers under their policies or screenshots/copies already saved by another user on their device. AI reports that are not linked to an account may remain in Cloudflare KV until the retention period above expires.</p>
 
 <h2>10. User choices</h2>
