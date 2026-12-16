@@ -25,7 +25,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 <main>
 <header>
 <h1>سياسة الخصوصية – دليلك للنجاح</h1>
-<p class="meta">آخر تحديث: 11 ديسمبر 2026 | Last updated: December 11, 2026</p>
+<p class="meta">آخر تحديث: 16 ديسمبر 2026 | Last updated: December 16, 2026</p>
 <p>توضح هذه السياسة كيفية جمع واستخدام وحماية وحذف المعلومات عند استخدام تطبيق «دليلك للنجاح – وزاريات الثالث متوسط». يدعم التطبيق المحتوى الدراسي للمراحل: السادس الابتدائي، الثالث المتوسط، السادس العلمي، والسادس الأدبي. التطبيق تعليمي مستقل وليس تابعاً لوزارة التربية العراقية.</p>
 <div class="notice"><strong>تنبيه للطلاب:</strong> لا تشارك كلمة مرورك أو رموز تسجيل الدخول أو عنوانك أو رقم هاتفك أو اسم مدرستك أو موقعك أو أي معلومات شخصية حساسة في الدردشة أو المساعد الذكي. لا تطلب من الآخرين إرسال هذه المعلومات إليك.</div>
 <nav aria-label="Language navigation"><a href="#arabic">النسخة العربية</a><a href="#english" dir="ltr">English version</a><a href="delete-account.html">طلب حذف الحساب</a></nav>
@@ -36,7 +36,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 <p>مطوّر تطبيق «دليلك للنجاح» هو المسؤول عن تشغيل التطبيق وإدارة البيانات التي يعالجها. للاستفسارات أو طلبات الخصوصية أو حذف الحساب: <a href="mailto:dhwalfqar666@gmail.com">dhwalfqar666@gmail.com</a>.</p>
 
 <h2>2. تسجيل الدخول والحساب</h2>
-<p>يمكن للمستخدم إنشاء حساب داخل التطبيق باستخدام Google Sign-In. تتم معالجة بيانات المصادقة بواسطة Google وSupabase Auth للتحقق من تسجيل الدخول وإدارة الجلسة. قد تشمل البيانات المرتبطة بالحساب عنوان البريد الإلكتروني ومعرّف الحساب وبيانات الملف الأساسية التي يوفرها حساب Google، مثل الاسم والصورة، بحسب ما يتيحه المستخدم ومزود تسجيل الدخول. لا نطلب كلمة مرور Google ولا نطلع عليها.</p>
+<p>يمكن للمستخدم إنشاء حساب وتسجيل الدخول داخل التطبيق باستخدام البريد الإلكتروني وكلمة المرور. تتم معالجة بيانات المصادقة بواسطة Supabase Auth للتحقق من بيانات الدخول وإدارة الجلسة. تشمل البيانات المرتبطة بالحساب عنوان البريد الإلكتروني ومعرّف الحساب، وقد يضيف المستخدم بيانات ملفه الشخصي مثل الاسم والصورة داخل التطبيق.</p>
 
 <h2>3. البيانات التي يعالجها التطبيق</h2>
 <ul>
@@ -112,7 +112,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 <p>The app developer operates Dalilak Lilnajah and is responsible for the data practices described here. For privacy questions, requests, or account deletion, contact <a href="mailto:dhwalfqar666@gmail.com">dhwalfqar666@gmail.com</a>.</p>
 
 <h2>2. Sign-in and accounts</h2>
-<p>Users can create an in-app account using Google Sign-In. Google and Supabase Auth process authentication to verify sign-in and manage the session. Account-related information may include the email address, account identifier, and basic Google profile information such as name and profile image, depending on what the user makes available. We do not ask for or receive the user's Google password.</p>
+<p>Users can create an account and sign in using their email address and password. Supabase Auth processes authentication to verify the sign-in details and manage the session. Account-related information includes the email address and account identifier. Users may add profile information such as a name and profile image within the app.</p>
 
 <h2>3. Information processed by the app</h2>
 <ul>
@@ -126,7 +126,7 @@ footer{border-top:1px solid var(--line);margin-top:34px;padding-top:16px;font-si
 <li><strong>AI assistant:</strong> When a user submits a question, the app sends the question, up to 10 previous conversation messages, and the selected school stage to a Cloudflare Worker and then to Google Gemini to generate a response. Under the current flow, AI assistant conversations are not stored as a permanent Supabase account history.</li>
 <li><strong>AI answer reports:</strong> If a user reports an AI response, the report category, reported answer, and optional note may be sent to Cloudflare for review. Reports are stored in Cloudflare KV for up to 90 days. This flow does not include the Supabase account identifier, so an older report may not be identifiable and immediately removable through account deletion.</li>
 <li><strong>News and study content:</strong> News is retrieved from the app server or a public GitHub news file as a fallback. Books and study files may open from local assets or external links; external hosts may process technical connection data under their own policies.</li>
-<li><strong>Local device storage:</strong> Some settings, saved study materials, study-timer preferences, private-message caches and pending messages, and the list of Google accounts the user chooses to remember are stored in the app's local storage. These may remain until removed in the app or by clearing app data, except for account-specific items removed after a successful in-app account deletion.</li>
+<li><strong>Local device storage:</strong> Some settings, saved study materials, study-timer preferences, private-message caches and pending messages, and the list of accounts the user chooses to remember are stored in the app's local storage. These may remain until removed in the app or by clearing app data, except for account-specific items removed after a successful in-app account deletion.</li>
 <li><strong>Technical data:</strong> Internet and hosting providers may process operational and security data such as IP address, request time, device/connection information, and logs under their own settings and policies.</li>
 </ul>
 
